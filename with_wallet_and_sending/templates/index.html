@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>MetaMask + счётчики</title>
+</head>
+<body>
+    <h1>popajopa_drainer</h1>
+
+    <div>
+        <button id="btn1">jop 1</button>
+        <span>pop: <span id="counter1">{{ counter1 }}</span></span>
+    </div>
+
+    <br>
+
+    <div>
+        <button id="btn2">connect MetaMask</button>
+        <span>Нажатий: <span id="counter2">{{ counter2 }}</span></span>
+    </div>
+
+    <br>
+
+    <div>
+        <strong>Адрес кошелька:</strong>
+        <span id="wallet-address">не подключен</span>
+    </div>
+
+    <!-- Подключаем наш JS-файл.
+         ВАЖНО: атрибут defer говорит браузеру:
+         "скачай файл сейчас, но выполни его ПОСЛЕ того, как HTML будет разобран". -->
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
